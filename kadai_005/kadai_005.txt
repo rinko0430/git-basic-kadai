@@ -1,0 +1,25 @@
+Goto@MacBook-Air-7 git_challenge % git init
+Initialized empty Git repository in /Users/Goto/Desktop/git_challenge/.git/
+
+Goto@MacBook-Air-7 git_challenge % git add hello_world.txt 
+Goto@MacBook-Air-7 git_challenge % git commit -m"一回目コミット"
+[main (root-commit) 746def8] 一回目コミット
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+Goto@MacBook-Air-7 git_challenge % git add hello_world.txt 
+Goto@MacBook-Air-7 git_challenge % git commit -m"二回目コミット"
+[main fedef54] 二回目コミット
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+Goto@MacBook-Air-7 git_challenge % git log
+commit fedef54c7e4bd615bc26c2cc37d3a37d7e48dba0 (HEAD -> main)
+Author: RinkoGoto <rinkogoto096@gmail.com>
+Date:   Sun May 3 14:31:37 2026 +0900
+
+    二回目コミット
+
+commit 746def842e995f2fd8f99311fc5e3811a4a80b04
+Author: RinkoGoto <rinkogoto096@gmail.com>
+Date:   Sun May 3 14:30:40 2026 +0900
+
+    一回目コミット
